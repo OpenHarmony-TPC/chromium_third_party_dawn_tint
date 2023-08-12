@@ -14,6 +14,8 @@
 
 #include "src/intrinsic_table.h"
 
+#include <utility>
+
 #include "gmock/gmock.h"
 #include "src/program_builder.h"
 #include "src/sem/atomic_type.h"
@@ -607,6 +609,14 @@ TEST_F(IntrinsicTableTest, SameOverloadReturnsSameIntrinsicPointer) {
   EXPECT_EQ(a, b);
   EXPECT_NE(a, c);
   EXPECT_NE(b, c);
+}
+
+TEST_F(IntrinsicTableTest, Err257Arguments) {  // crbug.com/1323605
+    auto* f32 = create<sem::F32>();
+    std::vector<const sem::Type*> arg_tys(257, f32);
+    auto* result = table->Lookup(IntrinsicType::kAbs, std::move(arg_tys), Source{});
+    ASSERT_EQ(result, nullptr);
+    ASSERT_THAT(Diagnostics().str(), HasSubstr("no matching call"));
 }
 
 }  // namespace

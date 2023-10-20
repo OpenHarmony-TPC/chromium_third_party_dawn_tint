@@ -1,10 +1,11 @@
 [
     {
-        "Name": "tint",                   # 上游开源软件名全称
-        "License":        # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE"      # 许可证所在文件路径
+        "Name": "tint",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
         "Version Number": "b4cd255c6ecc8db6d49274b8de378b33c478c629",
-        "Upstream URL": "https://dawn.googlesource.com/tint@b4cd255c6ecc8db6d49274b8de378b33c478c629",   # 上游软件包发布地址
-        "Description": "Dawn三方库"           # 开源软件功能描述
+        "Owner": "liujixin@huawei.com",
+        "Upstream URL": "https://dawn.googlesource.com/tint@b4cd255c6ecc8db6d49274b8de378b33c478c629",
+        "Description": "Dawn三方库"
     }
 ]

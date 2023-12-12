@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "tint",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "b4cd255c6ecc8db6d49274b8de378b33c478c629",
+        "Owner": "liujixin@huawei.com",
+        "Upstream URL": "https://dawn.googlesource.com/tint@b4cd255c6ecc8db6d49274b8de378b33c478c629",
+        "Description": "Dawn三方库"
+    }
+]
